@@ -1,0 +1,256 @@
+{
+  "current_user": {
+    "email": "juan.diaz@email.com",
+    "name": "Juan Díaz",
+    "phone": "987 654 321",
+    "address": "Av. Las Flores 450, Miraflores, Lima",
+    "avatar_initials": "JD",
+    "favorites": [
+      "prod-1",
+      "prod-5",
+      "prod-8"
+    ]
+  },
+  "users": {
+    "juan.diaz@email.com": {
+      "email": "juan.diaz@email.com",
+      "password": "123456",
+      "profile": {
+        "email": "juan.diaz@email.com",
+        "name": "Juan Díaz",
+        "phone": "987 654 321",
+        "address": "Av. Las Flores 450, Miraflores, Lima",
+        "avatar_initials": "JD",
+        "favorites": [
+          "prod-1",
+          "prod-5",
+          "prod-8"
+        ]
+      }
+    },
+    "maria.garcia@email.com": {
+      "email": "maria.garcia@email.com",
+      "password": "sec123",
+      "profile": {
+        "email": "maria.garcia@email.com",
+        "name": "María García",
+        "phone": "",
+        "address": "",
+        "avatar_initials": "MG",
+        "favorites": []
+      }
+    }
+  },
+  "cart": [
+    {
+      "product": {
+        "id": "prod-5",
+        "name": "Lino Natural Beige",
+        "category": "Lino",
+        "quality": "Lino Natural",
+        "color": "Beige",
+        "color_hex": "#E7D8BC",
+        "price_per_meter": 22.0,
+        "stock": 35,
+        "width": "1.45 m",
+        "description": "Tela de lino puro de textura rústica y tacto sumamente suave. Altamente transpirable, ideal para vestidos playeros, sacos casuales y mantelería fina.",
+        "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\lino_beige.png",
+        "is_available": true,
+        "is_featured": true,
+        "is_new": false,
+        "sales_count": 140
+      },
+      "meters": 2
+    }
+  ],
+  "favorites": [
+    "prod-1",
+    "prod-5",
+    "prod-6",
+    "prod-2"
+  ],
+  "orders": [
+    {
+      "order_number": "#TB-2024-0001",
+      "date_str": "15 mayo 2026",
+      "items": [
+        {
+          "product": {
+            "id": "prod-1",
+            "name": "Algodón Premium Blanco",
+            "category": "Algodón",
+            "quality": "Algodón Premium",
+            "color": "Blanco",
+            "color_hex": "#FFFFFF",
+            "price_per_meter": 18.0,
+            "stock": 45,
+            "width": "1.50 m",
+            "description": "Tela de algodón 100% orgánico de textura suave, fresca e hipoalergénica. Ideal para confeccionar camisas, vestidos de verano, sábanas y prendas infantiles de alta calidad.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\algodon_blanco.png",
+            "is_available": true,
+            "is_featured": true,
+            "is_new": false,
+            "sales_count": 120
+          },
+          "meters": 2
+        },
+        {
+          "product": {
+            "id": "prod-5",
+            "name": "Lino Natural Beige",
+            "category": "Lino",
+            "quality": "Lino Natural",
+            "color": "Beige",
+            "color_hex": "#E7D8BC",
+            "price_per_meter": 22.0,
+            "stock": 35,
+            "width": "1.45 m",
+            "description": "Tela de lino puro de textura rústica y tacto sumamente suave. Altamente transpirable, ideal para vestidos playeros, sacos casuales y mantelería fina.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\lino_beige.png",
+            "is_available": true,
+            "is_featured": true,
+            "is_new": false,
+            "sales_count": 140
+          },
+          "meters": 1
+        },
+        {
+          "product": {
+            "id": "prod-10",
+            "name": "Seda Premium Rojo",
+            "category": "Seda",
+            "quality": "Seda Premium",
+            "color": "Rojo",
+            "color_hex": "#AF1E28",
+            "price_per_meter": 36.5,
+            "stock": 10,
+            "width": "1.40 m",
+            "description": "Seda carmesí de brillo intenso y presencia imponente. Aporta drama y elegancia a cualquier creación de moda.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\seda_rojo.png",
+            "is_available": true,
+            "is_featured": false,
+            "is_new": false,
+            "sales_count": 65
+          },
+          "meters": 1
+        }
+      ],
+      "subtotal": 93.0,
+      "shipping_cost": 8.0,
+      "total": 101.0,
+      "customer_name": "Juan Díaz",
+      "customer_phone": "987 654 321",
+      "delivery_address": "Av. Las Flores 450, Miraflores, Lima",
+      "payment_method": "Transferencia bancaria",
+      "status": "Confirmado"
+    },
+    {
+      "order_number": "#TB-2024-0002",
+      "date_str": "10 mayo 2026",
+      "items": [
+        {
+          "product": {
+            "id": "prod-2",
+            "name": "Algodón Premium Negro",
+            "category": "Algodón",
+            "quality": "Algodón Premium",
+            "color": "Negro",
+            "color_hex": "#252525",
+            "price_per_meter": 20.0,
+            "stock": 30,
+            "width": "1.50 m",
+            "description": "Algodón teñido de negro profundo e intenso con excelente fijación de color. Muy resistente al lavado, perfecto para blusas elegantes, pantalones ligeros y accesorios.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\algodon_negro.png",
+            "is_available": true,
+            "is_featured": false,
+            "is_new": true,
+            "sales_count": 85
+          },
+          "meters": 2
+        },
+        {
+          "product": {
+            "id": "prod-6",
+            "name": "Lino Natural Verde",
+            "category": "Lino",
+            "quality": "Lino Natural",
+            "color": "Verde",
+            "color_hex": "#4F5B36",
+            "price_per_meter": 24.0,
+            "stock": 20,
+            "width": "1.45 m",
+            "description": "Lino natural en hermoso verde oliva. Caída fluida y acabado sofisticado característico de las fibras vegetales de alta gama.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\lino_verde.png",
+            "is_available": true,
+            "is_featured": false,
+            "is_new": true,
+            "sales_count": 70
+          },
+          "meters": 2
+        }
+      ],
+      "subtotal": 87.5,
+      "shipping_cost": 8.0,
+      "total": 95.5,
+      "customer_name": "Juan Díaz",
+      "customer_phone": "987 654 321",
+      "delivery_address": "Av. Las Flores 450, Miraflores, Lima",
+      "payment_method": "Yape",
+      "status": "Enviado"
+    },
+    {
+      "order_number": "#TB-2024-0003",
+      "date_str": "05 mayo 2026",
+      "items": [
+        {
+          "product": {
+            "id": "prod-8",
+            "name": "Seda Premium Blanco",
+            "category": "Seda",
+            "quality": "Seda Premium",
+            "color": "Blanco",
+            "color_hex": "#FFFFFF",
+            "price_per_meter": 35.0,
+            "stock": 15,
+            "width": "1.40 m",
+            "description": "Seda satinada pura de brillo deslumbrante y caída vaporosa. Ideal para vestidos de noche, lencería de lujo y blusas de alta costura.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\seda_blanco.png",
+            "is_available": true,
+            "is_featured": true,
+            "is_new": true,
+            "sales_count": 110
+          },
+          "meters": 3
+        },
+        {
+          "product": {
+            "id": "prod-11",
+            "name": "Denim Azul",
+            "category": "Denim",
+            "quality": "Denim Resistent",
+            "color": "Azul",
+            "color_hex": "#2D4B7D",
+            "price_per_meter": 26.0,
+            "stock": 60,
+            "width": "1.60 m",
+            "description": "Mezclilla/denim de algodón pesado de 12 oz. Trama resistente e índigo profundo, ideal para jeans, casacas y bolsos artesanales.",
+            "image_path": "C:\\Users\\joses\\Documents\\testapp\\src\\assets\\images\\denim_azul.png",
+            "is_available": true,
+            "is_featured": false,
+            "is_new": false,
+            "sales_count": 130
+          },
+          "meters": 1
+        }
+      ],
+      "subtotal": 131.0,
+      "shipping_cost": 8.0,
+      "total": 139.0,
+      "customer_name": "Juan Díaz",
+      "customer_phone": "987 654 321",
+      "delivery_address": "Av. Las Flores 450, Miraflores, Lima",
+      "payment_method": "Plin",
+      "status": "Entregado"
+    }
+  ]
+}
